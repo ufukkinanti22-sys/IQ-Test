@@ -279,18 +279,13 @@ Data disimpan di perangkat peserta dan dapat diekspor (JSON/CSV) atas keputusan 
 - Perbandingan skor mentah antarranah, karena skala dan kesulitannya berbeda.
 - Sertifikat skor.
 
-> **Catatan tentang aplikasi yang sudah ada di repositori.** Tes IQ di `index.html` saat ini mengubah persentase benar menjadi "skor IQ", persentil, dan sertifikat tanpa norma. Hal ini bertentangan dengan prinsip proyek baru. Asesmen baru akan dibangun terpisah, dan aplikasi lama perlu diputuskan: dihapus, diberi label ulang, atau diubah agar hanya melaporkan skor mentah.
+> **Catatan tentang aplikasi lama di repositori.** Tes IQ di `index.html` semula mengubah persentase benar menjadi "skor IQ", persentil, dan sertifikat tanpa norma. Hal ini bertentangan dengan prinsip proyek baru. Asesmen baru dibangun terpisah, dan aplikasi lama sudah diubah menjadi permainan latihan (lihat `02-butir.md` bagian 7).
 
 ---
 
-## 8. Keputusan yang menunggu jawaban
+## 8. Keputusan (dijawab 12 Desember 2026)
 
-1. Mode yang dipilih: pengembangan atau mengerjakan.
-2. Profil peserta, yaitu peserta yang akan mengerjakan (mode mengerjakan) atau populasi sasaran (mode pengembangan):
-   - usia;
-   - bahasa dominan;
-   - pendidikan terakhir;
-   - perangkat dan jenis input;
-   - kebutuhan aksesibilitas.
-3. Persetujuan atas kisi-kisi dan durasi, atau perubahan yang diinginkan.
-4. Nasib aplikasi tes IQ lama.
+1. **Mode:** pengembangan. Butir, kunci, dan pembahasan ditampilkan untuk ditelaah.
+2. **Profil peserta:** mengikuti rekomendasi penyusun. Rinciannya ada di `02-butir.md` bagian 1.
+3. **Kisi-kisi dan durasi:** tidak diubah.
+4. **Aplikasi tes IQ lama:** diubah menjadi permainan latihan tanpa IQ, persentil, atau kategori.

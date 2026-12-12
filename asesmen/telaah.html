@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Telaah bank butir — Asesmen Kognitif Dewasa</title>
+  <link rel="stylesheet" href="telaah.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <p class="status">Mode pengembangan · Draf bank uji coba v0.1 · Belum diuji pada peserta</p>
+      <h1>Telaah bank butir asesmen kognitif dewasa</h1>
+      <p class="lead">Halaman ini menampilkan seluruh butir beserta kunci, alasan pengecoh, rubrik, dan hasil pemeriksaan otomatis, untuk ditelaah ahli sebelum uji coba. Tingkat kesulitan yang tertera adalah <b>perkiraan penyusun</b>. Belum ada data tentang kesulitan, daya pembeda, reliabilitas, atau validitas butir-butir ini.</p>
+      <label class="toggle"><input type="checkbox" id="hide-keys" /> Sembunyikan kunci dan alasan (untuk mencoba mengerjakan tanpa melihat jawaban)</label>
+      <nav id="toc" class="toc"></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section id="ringkasan" class="card">
+      <h2>Hasil pemeriksaan otomatis</h2>
+      <p class="muted">Pemeriksaan ini menangkap kesalahan mekanis (kunci salah hitung, opsi kembar, jawaban alternatif yang sah menurut aturan formal, ketidakseimbangan kunci). Pemeriksaan ini tidak menggantikan telaah ahli dan tidak mengukur kualitas psikometri.</p>
+      <div id="sum"></div>
+    </section>
+    <div id="content"></div>
+  </main>
+  <script src="lib/kubus.js"></script>
+  <script src="lib/gambar.js"></script>
+  <script src="lib/matriks.js"></script>
+  <script src="lib/periksa.js"></script>
+  <script src="bank/verbal.js"></script>
+  <script src="bank/penalaran.js"></script>
+  <script src="bank/spasial.js"></script>
+  <script src="bank/memori.js"></script>
+  <script src="bank/kecepatan.js"></script>
+  <script src="telaah.js"></script>
+</body>
+</html>
