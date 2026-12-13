@@ -291,7 +291,7 @@
         const kunci = kunciDari(t.urutan);
         const benar = sama(r.jawaban, kunci);
         if (!benar) salah++;
-        respons.push({ bagian: bagianNama, urutan: respons.length + 1, id: t.id, panjang: p, jawaban: r.jawaban.join(" "), benar, waktuMs: r.rt, terganggu: terganggu || undefined });
+        respons.push({ bagian: bagianNama, urutan: respons.length + 1, id: t.id, panjang: p, kunci: kunci.join(" "), jawaban: r.jawaban.join(" "), benar, waktuMs: r.rt, terganggu: terganggu || undefined });
         parsial(kode, respons);
       }
       if (salah === blok.length) { catat("aturan_henti", { bagian: bagianNama, panjang: p }); break; }
@@ -447,7 +447,7 @@
       const kunci = set.unsur.map((u) => u.huruf);
       const posisiBenar = kunci.filter((h, i) => r.jawaban[i] === h).length;
       respons.push({
-        urutan: respons.length + 1, id: set.id, panjang: set.panjang, jawaban: r.jawaban.join(" "), benar: posisiBenar === set.panjang,
+        urutan: respons.length + 1, id: set.id, panjang: set.panjang, kunci: kunci.join(" "), jawaban: r.jawaban.join(" "), benar: posisiBenar === set.panjang,
         hurufPosisiBenar: posisiBenar, hitungBenar: hitung.filter((h) => h.benar).length, hitungHabisWaktu: hitung.filter((h) => h.habis).length,
         waktuHitungMs: hitung.map((h) => Math.round(h.rt)), waktuMs: r.rt, terganggu: I.gangguan.tersembunyi > g0 || undefined,
       });
@@ -491,7 +491,7 @@
       tampil(`<div class="kartu stimulus">${K.html(t)}${tombol}</div>`);
       const r = await tungguRespons(K.peta, sisa);
       if (r.nilai === null) break; // percobaan yang terpotong waktu tidak dihitung
-      respons.push({ urutan: i + 1, id: `${kode}-${i + 1}`, jawaban: r.nilai, benar: r.nilai === t.kunci, waktuMs: r.rt, cara: r.cara, terganggu: I.gangguan.tersembunyi > g0 || undefined });
+      respons.push({ urutan: i + 1, id: `${kode}-${i + 1}`, kunci: t.kunci, jawaban: r.nilai, benar: r.nilai === t.kunci, waktuMs: r.rt, cara: r.cara, terganggu: I.gangguan.tersembunyi > g0 || undefined });
       if (i % 10 === 0) parsial(kode, respons);
       tampil(`<div class="kartu stimulus"></div>`);
       await tidur(120);

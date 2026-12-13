@@ -12,10 +12,12 @@ Repositori ini berisi dua hal yang terpisah:
 | 1. Rancangan (ranah, kisi-kisi, durasi) | Selesai | `docs/asesmen-kognitif/01-rancangan.md` |
 | 2. Pembuatan butir (bank uji coba v0.1) | Selesai, menunggu telaah ahli | `docs/asesmen-kognitif/02-butir.md` |
 | 3. Aplikasi pelaksanaan (bentuk uji coba A/B) | Selesai, belum dicoba pada peserta | `docs/asesmen-kognitif/03-pelaksanaan.md` |
-| 4. Laporan | Belum | — |
+| 4. Laporan deskriptif (skor mentah, pola kesalahan, faktor pembatas) | Selesai, belum dipakai pada data peserta | `docs/asesmen-kognitif/04-laporan.md` |
 | 5. Rencana validasi | Belum | — |
 
 **Pelaksanaan:** jalankan `python3 -m http.server 8000`, lalu buka http://localhost:8000/asesmen/. Tambahkan `?uji=1` untuk mencoba alur dengan waktu dipersingkat (data mode ini tidak untuk analisis). Hasil disimpan di browser dan diunduh sebagai JSON/CSV; tidak ada skor yang ditampilkan.
+
+**Laporan:** buka http://localhost:8000/asesmen/laporan.html, lalu muat sesi dari perangkat atau dari berkas JSON. Halaman ini menampilkan skor mentah per subtes, pola kesalahan, faktor yang membatasi penafsiran, dan penilaian manual V3. Tidak ada IQ, persentil, atau kategori kemampuan.
 
 **Telaah bank butir:** buka `asesmen/telaah.html` di browser. Halaman ini menampilkan kunci, alasan pengecoh, rubrik, dan hasil pemeriksaan otomatis.
 
@@ -25,6 +27,8 @@ Repositori ini berisi dua hal yang terpisah:
 node asesmen/tools/periksa.js     # kunci, keunikan jawaban, keseimbangan, batasan stimulus
 node asesmen/tools/uji-lipat.js   # uji silang model lipatan kubus
 node asesmen/tools/buat-bank.js   # bangkitkan ulang stimulus beku (S1, S2, memori, kecepatan)
+node asesmen/tools/uji-skor.js    # uji penskoran laporan dengan sesi buatan
+node asesmen/tools/rekap.js data/ --keluar rekap/   # rekap banyak sesi ke CSV untuk analisis
 ```
 
 Struktur:

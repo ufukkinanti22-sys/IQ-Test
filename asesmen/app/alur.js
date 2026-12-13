@@ -193,7 +193,10 @@
       <p class="muted">ID sesi ${esc(S.idSesi)} · bentuk ${esc(S.bentuk)} · ${tab} kali berpindah tab atau jendela.</p>
       <h3>Unduh data</h3>
       <p>Berkas JSON berisi seluruh catatan (termasuk waktu dan kejadian). Berkas CSV berisi satu baris per jawaban. Data belum dikirim ke mana pun.</p>
-      <div class="aksi kiri"><button class="tbl utama" data-aksi="json">Unduh JSON</button><button class="tbl utama" data-aksi="csv">Unduh CSV</button><button class="tbl" data-aksi="hapus">Hapus data dari perangkat ini</button><button class="tbl" data-aksi="baru">Mulai sesi baru</button></div></div>`);
+      <div class="aksi kiri"><button class="tbl utama" data-aksi="json">Unduh JSON</button><button class="tbl utama" data-aksi="csv">Unduh CSV</button><button class="tbl" data-aksi="hapus">Hapus data dari perangkat ini</button><button class="tbl" data-aksi="baru">Mulai sesi baru</button></div>
+      <h3>Untuk peneliti</h3>
+      <p class="muted">Laporan deskriptif (skor mentah, pola kesalahan, faktor pembatas, dan penilaian manual jawaban terbuka) dapat dibuka di perangkat ini. Laporan memuat rubrik penilaian.</p>
+      <div class="aksi kiri"><a class="tbl" href="laporan.html?dari=perangkat">Buka laporan deskriptif</a></div></div>`);
     for (;;) {
       const b = await tungguKlik("[data-aksi]");
       const a = b.dataset.aksi;
