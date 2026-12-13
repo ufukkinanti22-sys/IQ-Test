@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Tes IQ Lengkap + Sertifikat</title>
+  <title>Permainan Latihan Logika</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&family=Great+Vibes&display=swap" rel="stylesheet" />
@@ -13,9 +13,10 @@
   <!-- ============ LANDING ============ -->
   <section id="screen-start" class="screen active">
     <div class="card hero">
-      <div class="badge">Tes IQ · 36 Soal · 40 Menit</div>
-      <h1>Ukur Kecerdasan Anda</h1>
-      <p class="lead">Tes ini mengukur empat aspek kemampuan kognitif. Setelah selesai, Anda mendapat skor IQ, analisis per kategori, pembahasan soal, dan <strong>sertifikat IQ</strong> yang bisa diunduh.</p>
+      <div class="badge">Permainan latihan · 36 soal · 40 menit</div>
+      <h1>Latih Logika Anda</h1>
+      <p class="lead">Permainan latihan berisi soal angka, kata, logika, dan pola gambar. Setelah selesai, Anda melihat jumlah jawaban benar, pembahasan setiap soal, dan <strong>sertifikat penyelesaian</strong> yang bisa diunduh.</p>
+      <p class="notice"><b>Ini bukan tes IQ.</b> Soal-soal ini belum diuji pada kelompok pembanding, jadi skornya tidak diubah menjadi IQ, persentil, atau kategori kecerdasan, dan tidak dapat dibandingkan dengan orang lain.</p>
 
       <div class="cat-grid">
         <div class="cat"><span class="ic">🔢</span><b>Numerik</b><small>Pola angka & aritmetika</small></div>
@@ -28,13 +29,13 @@
         <li>Waktu total <b>40 menit</b>. Tes otomatis selesai saat waktu habis.</li>
         <li>Soal makin sulit seiring berjalannya tes. Soal sulit bernilai lebih tinggi.</li>
         <li>Anda boleh melompati soal dan kembali lagi lewat navigasi nomor.</li>
-        <li>Kerjakan sendiri tanpa kalkulator agar hasilnya akurat.</li>
+        <li>Kerjakan sendiri tanpa kalkulator supaya latihannya bermanfaat.</li>
       </ul>
 
       <form id="start-form">
-        <label for="name">Nama lengkap (untuk sertifikat)</label>
+        <label for="name">Nama (untuk sertifikat penyelesaian)</label>
         <input id="name" type="text" maxlength="40" placeholder="Contoh: Budi Santoso" required autocomplete="name" />
-        <button class="btn primary big" type="submit">Mulai Tes →</button>
+        <button class="btn primary big" type="submit">Mulai Latihan →</button>
       </form>
     </div>
   </section>
@@ -71,22 +72,21 @@
   <!-- ============ RESULT ============ -->
   <section id="screen-result" class="screen">
     <div class="card result-card">
-      <div class="badge">Hasil Tes IQ</div>
+      <div class="badge">Hasil latihan</div>
       <h2 id="r-name"></h2>
-      <div class="score-big"><span>Skor IQ</span><b id="r-iq">100</b><em id="r-class">Rata-rata</em></div>
-      <svg id="bell" viewBox="0 0 600 190" class="bell"></svg>
+      <div class="score-big"><span>Jawaban benar</span><b id="r-correct-big">0</b><em id="r-of">dari 36 soal</em></div>
       <div class="stats">
-        <div><b id="r-pct"></b><span>Persentil</span></div>
-        <div><b id="r-correct"></b><span>Jawaban benar</span></div>
+        <div><b id="r-pts"></b><span>Poin (soal sulit bernilai lebih)</span></div>
+        <div><b id="r-skip"></b><span>Tidak dijawab</span></div>
         <div><b id="r-time"></b><span>Waktu pengerjaan</span></div>
       </div>
       <p id="r-desc" class="desc"></p>
-      <h3>Profil Kemampuan</h3>
+      <h3>Jawaban benar per jenis soal</h3>
       <div id="r-cats" class="bars"></div>
     </div>
 
     <div class="card cert-card">
-      <h3>Sertifikat IQ Anda</h3>
+      <h3>Sertifikat penyelesaian</h3>
       <canvas id="cert" width="2000" height="1414"></canvas>
       <div class="cert-actions">
         <button id="dl-png" class="btn primary">⬇ Unduh PNG</button>
@@ -99,8 +99,8 @@
       <div id="review" class="review"></div>
     </div>
 
-    <div class="center"><button id="btn-retry" class="btn">↻ Ulangi Tes</button></div>
-    <p class="disclaimer">Tes ini adalah estimasi untuk latihan dan hiburan, bukan pengganti tes IQ terstandar yang diselenggarakan psikolog berlisensi.</p>
+    <div class="center"><button id="btn-retry" class="btn">↻ Ulangi latihan</button></div>
+    <p class="disclaimer">Permainan latihan untuk hiburan. Skor hanya menunjukkan jumlah jawaban benar pada soal-soal ini, bukan ukuran kecerdasan, dan tidak dapat dipakai untuk keputusan apa pun.</p>
   </section>
 
   <script src="questions.js"></script>

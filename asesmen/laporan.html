@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>Laporan deskriptif — asesmen kognitif (prototipe)</title>
+  <link rel="stylesheet" href="laporan.css" />
+</head>
+<body>
+  <header class="atas no-print">
+    <div class="wrap">
+      <p class="status">Prototipe penelitian · untuk peneliti</p>
+      <h1>Laporan deskriptif hasil asesmen</h1>
+      <p class="lead">Halaman ini mengolah berkas data sesi menjadi skor mentah per subtes, pola kesalahan, dan faktor yang membatasi penafsiran. Tidak ada IQ, persentil, atau kategori kemampuan, karena belum ada norma dan bukti reliabilitas.</p>
+      <div class="muat">
+        <button class="tbl" id="dari-perangkat">Muat sesi dari perangkat ini</button>
+        <label class="tbl berkas">Pilih berkas JSON…<input type="file" id="berkas" accept=".json,application/json" /></label>
+        <span id="pesan" class="muted" role="status"></span>
+      </div>
+    </div>
+  </header>
+  <main class="wrap" id="isi"><p class="muted kosong">Belum ada data. Muat sesi dari perangkat ini atau pilih berkas JSON hasil unduhan aplikasi pelaksanaan.</p></main>
+
+  <script src="lib/kubus.js"></script>
+  <script src="lib/gambar.js"></script>
+  <script src="lib/matriks.js"></script>
+  <script src="bank/verbal.js"></script>
+  <script src="bank/penalaran.js"></script>
+  <script src="bank/spasial.js"></script>
+  <script src="bank/memori.js"></script>
+  <script src="bank/kecepatan.js"></script>
+  <script src="lib/skor.js"></script>
+  <script src="laporan.js"></script>
+</body>
+</html>
