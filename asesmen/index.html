@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>Asesmen Kemampuan Kognitif — prototipe uji coba</title>
+  <link rel="stylesheet" href="pelaksanaan.css" />
+</head>
+<body>
+  <div id="pita-uji" class="pita-uji" hidden>MODE UJI SISTEM — waktu dipersingkat, data tidak untuk analisis</div>
+  <header class="kepala">
+    <div class="kepala-isi">
+      <div><div id="k-judul" class="k-judul">Memuat…</div><div id="k-bagian" class="k-bagian"></div></div>
+      <div id="k-waktu" class="k-waktu" aria-live="off" hidden>--:--</div>
+    </div>
+  </header>
+  <main id="panggung" aria-live="polite">
+    <div class="kartu"><p>Memuat asesmen…</p><noscript><p>Asesmen ini memerlukan JavaScript.</p></noscript></div>
+  </main>
+  <footer class="kaki">Prototipe penelitian · bukan tes diagnosis · tidak menghasilkan skor IQ · data hanya disimpan di perangkat ini</footer>
+
+  <script src="lib/kubus.js"></script>
+  <script src="lib/gambar.js"></script>
+  <script src="lib/matriks.js"></script>
+  <script src="bank/verbal.js"></script>
+  <script src="bank/penalaran.js"></script>
+  <script src="bank/spasial.js"></script>
+  <script src="bank/memori.js"></script>
+  <script src="bank/kecepatan.js"></script>
+  <script src="lib/periksa.js"></script>
+  <script src="lib/bentuk.js"></script>
+  <script src="app/inti.js"></script>
+  <script src="app/tugas.js"></script>
+  <script src="app/alur.js"></script>
+</body>
+</html>

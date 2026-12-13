@@ -11,9 +11,11 @@ Repositori ini berisi dua hal yang terpisah:
 | --- | --- | --- |
 | 1. Rancangan (ranah, kisi-kisi, durasi) | Selesai | `docs/asesmen-kognitif/01-rancangan.md` |
 | 2. Pembuatan butir (bank uji coba v0.1) | Selesai, menunggu telaah ahli | `docs/asesmen-kognitif/02-butir.md` |
-| 3. Aplikasi pelaksanaan | Belum | — |
+| 3. Aplikasi pelaksanaan (bentuk uji coba A/B) | Selesai, belum dicoba pada peserta | `docs/asesmen-kognitif/03-pelaksanaan.md` |
 | 4. Laporan | Belum | — |
 | 5. Rencana validasi | Belum | — |
+
+**Pelaksanaan:** jalankan `python3 -m http.server 8000`, lalu buka http://localhost:8000/asesmen/. Tambahkan `?uji=1` untuk mencoba alur dengan waktu dipersingkat (data mode ini tidak untuk analisis). Hasil disimpan di browser dan diunduh sebagai JSON/CSV; tidak ada skor yang ditampilkan.
 
 **Telaah bank butir:** buka `asesmen/telaah.html` di browser. Halaman ini menampilkan kunci, alasan pengecoh, rubrik, dan hasil pemeriksaan otomatis.
 
@@ -31,6 +33,7 @@ Struktur:
 | --- | --- |
 | `asesmen/bank/` | Bank butir per ranah (verbal, penalaran, spasial, memori, kecepatan) |
 | `asesmen/lib/` | Penggambar stimulus, mesin aturan matriks, model lipatan kubus, pemeriksaan |
+| `asesmen/app/` | Aplikasi pelaksanaan: sesi dan pencatatan (`inti.js`), pelaksana subtes (`tugas.js`), alur (`alur.js`) |
 | `asesmen/tools/` | Skrip pembangkit dan pemeriksa |
 
 ## Permainan Latihan Logika
